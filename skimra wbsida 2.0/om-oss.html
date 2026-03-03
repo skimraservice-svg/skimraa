@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Skimra – Om oss</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Fraunces:ital,wght@0,700;0,900;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="index.html" class="logo">
+    <img src="vit.png" alt="Skimra" class="logo-img">
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Hem</a></li>
+    <li><a href="om-oss.html" class="nav-active">Om oss</a></li>
+    <li><a href="kontakta.html">Kontakt</a></li>
+  </ul>
+  <div class="nav-right">
+    <div class="nav-phone">📞 070-123 45 67</div>
+    <a href="index.html#offert" class="btn btn-yellow">Begär offert</a>
+    <button class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html" onclick="closeMenu()">Hem</a>
+  <a href="om-oss.html" onclick="closeMenu()">Om oss</a>
+  <a href="kontakta.html" onclick="closeMenu()">Kontakt</a>
+  <a href="tel:0701234567" style="color:var(--blue);">📞 070-123 45 67</a>
+  <a href="index.html#offert" class="btn btn-yellow" onclick="closeMenu()" style="text-align:center;">Begär offert</a>
+</div>
+
+<!-- HERO -->
+<section class="about-hero">
+  <div class="about-hero-text">
+    <div class="hero-badge">
+      <span>✦</span>
+      <span>Sedan 2025</span>
+    </div>
+    <h1>Vi är <em>Skimra</em></h1>
+    <p>Ett passionerat team som tror att kristallklara fönster gör livet lite ljusare — bokstavligt talat.</p>
+  </div>
+  <div class="about-hero-image">
+    <div class="about-img-box">
+      <img src="about-hero.jpg" alt="Skimra teamet">
+    </div>
+  </div>
+</section>
+
+<!-- STORY -->
+<section class="story-section">
+  <div class="story-grid">
+    <div class="story-image">
+      <img src="story-image.jpg" alt="Vår historia">
+    </div>
+    <div class="story-text">
+      <p class="section-tag">VÅR HISTORIA</p>
+      <h2>Från enkel idé till skinande verklighet</h2>
+      <p>Skimra grundades 2025 av fyra tonårspojkar som ville skapa sitt eget sommarjobb. Det som började med en enkel idé, en hink och viljan att arbeta hårt, utvecklades snabbt till något större. Vi insåg tidigt att noggrannhet, bra service och ett leende tar en långt.</p>
+      <p>Det som startade som ett sommarprojekt har idag vuxit till en seriös fönsterputsfirma med höga ambitioner. Vi brinner för att leverera skinande rena fönster och en service som överträffar förväntningar. Varje uppdrag är en chans att visa att hårt arbete och kvalitet alltid lönar sig.</p>
+      <div class="story-stats">
+        <div class="stat">
+          <div class="stat-num">10+</div>
+          <div class="stat-label">Anstälda</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">100+</div>
+          <div class="stat-label">Nöjda kunder</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">1 000+</div>
+          <div class="stat-label">Putsade fönster</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VÄRDERINGAR -->
+<section class="values-section">
+    <div class="section-header">
+      <p class="section-tag-center">VÅRA VÄRDERINGAR</p>
+      <h2>Det vi står för</h2>
+      <p>Utvändig fönsterputs kräver precision, säkerhet och rätt utrustning. Det är grunden i allt vi gör.</p>
+    </div>
+    <div class="values-grid">
+  
+      <div class="value-card">
+        <div class="value-icon"></div>
+        <h3>Säkerhet</h3>
+        <p>Vi arbetar säkert på höjd och följer alltid rätt metoder och rutiner för en trygg arbetsmiljö.</p>
+      </div>
+  
+      <div class="value-card">
+        <div class="value-icon"></div>
+        <h3>Precision</h3>
+        <p>Vi lämnar inga ränder eller fläckar – varje fönster ska vara skinande rent.</p>
+      </div>
+  
+      <div class="value-card">
+        <div class="value-icon"></div>
+        <h3>Pålitlighet</h3>
+        <p>Vi håller tider, kommunicerar tydligt och levererar det vi lovar – varje gång.</p>
+      </div>
+  
+      <div class="value-card">
+        <div class="value-icon"></div>
+        <h3>Professionell utrustning</h3>
+        <p>Vi använder moderna och effektiva metoder för bästa möjliga resultat utvändigt.</p>
+      </div>
+  
+    </div>
+  </section>
+
+<!-- TEAMET -->
+<section class="team-section">
+  <div class="section-header">
+    <p class="section-tag-center">TEAMET</p>
+    <h2>Människorna bakom Skimra</h2>
+    <p>Lär känna de dedikerade proffsen som ser till att dina fönster alltid skimrar.</p>
+  </div>
+  <div class="team-grid">
+    <div class="team-card">
+      <div class="team-img">
+        <img src="simon.PNG" alt="Simon strandhagen">
+      </div>
+      <div class="team-info">
+        <h3>Simon strandhagen</h3>
+        <span class="team-role">Grundare & VD</span>
+        <p>Leder företaget och ansvarar för vår utveckling och kvalitet.</p>
+      </div>
+    </div>
+    <div class="team-card">
+      <div class="team-img">
+        <img src="måns.PNG" alt="Måns Lundblad">
+      </div>
+      <div class="team-info">
+        <h3>Måns Lundblad</h3>
+        <span class="team-role">Arbetsledare</span>
+        <p>Planerar arbetet och säkerställer hög kvalitet i varje uppdrag.</p>
+      </div>
+    </div>
+    <div class="team-card">
+      <div class="team-img">
+        <img src="lukas.PNG" alt="Lukas Nysted">
+      </div>
+      <div class="team-info">
+        <h3>Lukas Nysted</h3>
+        <span class="team-role">Marknadsansvarig</span>
+        <p>Ansvarar för marknadsföring och vår synlighet.</p>
+      </div>
+    </div>
+    <div class="team-card">
+      <div class="team-img">
+        <img src="razmark.PNG" alt="Alexander Razmark">
+      </div>
+      <div class="team-info">
+        <h3>Alexander Razmark</h3>
+        <span class="team-role">Kundsupport</span>
+        <p>Sköter bokningar och ser till att kunder får snabb hjälp.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TIDSLINJE -->
+<section class="timeline-section">
+    <div class="section-header">
+      <p class="section-tag-center">VÅR RESA</p>
+      <h2>Från start till idag</h2>
+    </div>
+    <div class="timeline">
+  
+      <div class="timeline-item">
+        <div class="timeline-year">2025</div>
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3>Starten</h3>
+          <p>Fyra tonårspojkar startar Skimra som ett sommarjobb med enkla verktyg, stora ambitioner och viljan att arbeta hårt.</p>
+        </div>
+      </div>
+  
+      <div class="timeline-item">
+        <div class="timeline-year">2025</div>
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3>Första kunderna</h3>
+          <p>Genom hårt arbete och nöjda kunder sprids ryktet snabbt och vi börjar få regelbundna uppdrag i närområdet.</p>
+        </div>
+      </div>
+  
+      <div class="timeline-item">
+        <div class="timeline-year">2026</div>
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3>Vi växer</h3>
+          <p>Sommarjobbet blir en seriös satsning. Vi investerar i professionell utrustning och tar oss an större uppdrag.</p>
+        </div>
+      </div>
+  
+      <div class="timeline-item">
+        <div class="timeline-year">2026</div>
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3>Fler uppdrag</h3>
+          <p>Allt fler hushåll och företag väljer oss för vår noggrannhet, punktlighet och personliga service.</p>
+        </div>
+      </div>
+  
+      <div class="timeline-item">
+        <div class="timeline-year">Idag</div>
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3>Framtiden</h3>
+          <p>Vi fortsätter växa med samma driv som från dag ett – att leverera skinande rena fönster och service i toppklass.</p>
+        </div>
+      </div>
+  
+    </div>
+  </section>
+
+<!-- CTA -->
+<section class="about-cta">
+  <div class="about-cta-inner">
+    <h2>Redo för kristallklara fönster?</h2>
+    <p>Låt oss ta hand om dina fönster — snabbt, enkelt och prisvärt.</p>
+    <div class="cta-btns">
+      <a href="index.html#offert" class="btn btn-yellow">Begär offert</a>
+      <a href="kontakta.html" class="btn btn-white-outline">Kontakta oss</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="kontakt-footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <img src="blå.png" alt="Skimra" class="footer-logo-img">
+        <p class="footer-desc">Professionell fönsterputsning för hem och företag. Kristallklara resultat — varje gång.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Tjänster</h4>
+        <ul>
+          <li><a href="#">Bostadsputsning</a></li>
+          <li><a href="#">Kommersiell</a></li>
+          <li><a href="#">Specialtjänster</a></li>
+          <li><a href="#">Fasadtvätt</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Företaget</h4>
+        <ul>
+          <li><a href="om-oss.html">Om oss</a></li>
+          <li><a href="#">Varför</a></li>
+          <li><a href="#">Hem</a></li>
+          <li><a href="kontakta.html">Kontakt</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+      </div>
+    </div>
+    <div class="footer-divider"></div>
+    <div class="footer-bottom">
+    </div>
+  </footer>
+
+<script src="om-oss.js"></script>
+</body>
+</html>

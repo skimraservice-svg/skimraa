@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Skimra – Professionell Fönsterputsning</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Fraunces:ital,wght@0,700;0,900;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="logo">
+    <img src="vit.png" alt="Skimra" class="logo-img">
+  </a>
+  <ul class="nav-links">
+    <li><a href="#">Hem</a></li>
+    <li><a href="om-oss.html">Om oss</a></li>
+    <li><a href="kontakta.html">Kontakt</a></li>
+  </ul>
+  <div class="nav-right">
+    <div class="nav-phone">📞 070-123 45 67</div>
+    <a href="#offert" class="btn btn-yellow">Begär offert</a>
+    <button class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#" onclick="closeMenu()">Hem</a>
+  <a href="om-oss.html" onclick="closeMenu()">Om oss</a>
+  <a href="kontakta.html" onclick="closeMenu()">Kontakt</a>
+  <a href="tel:0701234567" style="color:var(--blue);">📞 070-123 45 67</a>
+  <a href="#offert" class="btn btn-yellow" onclick="closeMenu()" style="text-align:center;">Begär offert</a>
+</div>
+
+<!-- HERO -->
+<br><br>
+<section class="hero">
+  <div class="hero-text">
+    <div class="hero-badge">
+      <span>Utmärkt</span>
+      <span class="stars">★★★★★</span>
+      <span class="trustpilot">Trustpilot</span>
+    </div>
+    <h1>Förvandla ditt hem med vår fönsterputsning</h1>
+    <p>Skimra erbjuder fönsterputsning för hem och företag. Vi levererar kristallklara resultat varje gång</p>
+    <div class="hero-btns">
+      <a href="#offert" class="btn btn-yellow">Begär offert</a>
+      <a href="kontakta.html" class="btn btn-outline">kontakta oss</a>
+    </div>
+  </div>
+  <div class="hero-image">
+    <div class="hero-img-box">
+      <img src="Skärmavbild_2026-03-02_kl._16.12.18-removebg-preview.png" alt="Fönsterputsare"> 
+</section>
+<div class="spacer"></div>
+<!-- OM OSS -->
+<section class="strategy" id="om-oss">
+  <div class="strategy-text">
+    <h2>Upptäck teamet bakom skinande fönster</h2>
+    <p>Vi på Skimra brinner för noggrannhet, pålitlighet och kundnöjdhet. Klicka på knappen nedan för att lära känna oss och vår resa.</p>
+    <a href="om-oss.html" class="btn btn-yellow">Om Oss</a>
+    <div class="customers-wrap">
+      <div class="customers-badge">
+        <div class="avatars">
+          <div class="avatar">😊</div>
+          <div class="avatar">😄</div>
+          <div class="avatar">🙂</div>
+          <div class="avatar">😎</div>
+        </div>
+        <strong>100+ Nöjda kunder</strong>
+      </div>
+    </div>
+  </div>
+  <div class="strategy-image">
+    <img src="team.png" alt="Vårt team">
+  </div>
+</section>
+
+<!-- TJÄNSTER -->
+<section class="services" id="tjanster">
+  <div class="section-header">
+    <h2>Våra tjänster</h2>
+    <p>Skimra erbjuder ett komplett utbud av fönsterputsningstjänster för alla typer av fastigheter.</p>
+  </div>
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="service-num">01</div>
+      <h3>Bostadsputsning</h3>
+      <div class="service-img"><img src="komerciel.png" alt="Bostadsputsning"></div>
+      <div class="service-footer"><a href="#offert" class="btn btn-yellow">Begär offert</a></div>
+    </div>
+    <div class="service-card">
+      <div class="service-num">02</div>
+      <h3>Kommersiell putsning</h3>
+      <div class="service-img"><img src="företag.png"Kommersiell putsning"></div>
+      <div class="service-footer"><a href="#offert" class="btn btn-yellow">Begär offert</a></div>
+    </div>
+    <div class="service-card">
+      <div class="service-num">03</div>
+      <h3>Specialtjänster</h3>
+      <div class="service-img"><img src="spesial.png" alt="Specialtjänster"></div>
+      <div class="service-footer"><a href="#offert" class="btn btn-yellow">Begär offert</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- LÖSNINGAR -->
+<section class="solutions">
+  <div class="solutions-image">
+    <img src="laying on groud.png" alt="Lösningar">
+  </div>
+  <div class="solutions-text">
+    <h2>Lösningar för din fastighet</h2>
+    <p>Du behöver en fönsterputsare som förstår ditt hem och din verksamhet — en partner som levererar professionella resultat anpassade för dina specifika behov.</p>
+    <a href="#offert" class="btn btn-yellow">Begär offert</a>
+  </div>
+</section>
+
+<!-- VARFÖR OSS -->
+<section class="why">
+  <div class="section-header">
+    <h2>Varför välja Skimra?</h2>
+    <p>Vi levererar kvalitet, pålitlighet och kundnöjdhet — varje gång.</p>
+  </div>
+  <div class="why-grid">
+    <div class="why-card">
+      <span class="why-icon"></span>
+      <h3>Alla fönstertyper</h3>
+      <p>Vi hanterar alla sorters fönster — enkla, dubbla, takluckor och mer.</p>
+    </div>
+    <div class="why-card">
+      <span class="why-icon"></span>
+      <h3>Snabb bokning</h3>
+      <p>Boka online och få en tid inom 48 timmar. Vi är flexibla.</p>
+    </div>
+    <div class="why-card">
+      <span class="why-icon"></span>
+      <h3>Nöjdhetsgaranti</h3>
+      <p>Inte nöjd? Vi kommer tillbaka och putsar om — utan extra kostnad.</p>
+    </div>
+    <div class="why-card">
+      <span class="why-icon"></span>
+      <h3>Miljövänligt</h3>
+      <p>Vi använder enbart miljögodkända rengöringsmedel.</p>
+    </div>
+  </div>
+</section>
+<br><br><br>
+
+<!<!-- OFFERT -->
+<section class="quote-section" id="offert">
+  <div class="section-header">
+    <p class="section-label">KOSTNADSFRI OFFERT</p>
+    <h2>Beräkna ditt pris</h2>
+    <p>Börja med att ange kvadratmeter och antal fönster — se priset direkt.</p>
+  </div>
+  <div class="quote-card">
+    <form id="quoteForm">
+
+      <!-- STEG 1: Kvm + fönster -->
+      <div id="step1">
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="sqm">Boyta (m²)</label>
+            <input type="number" id="sqm" placeholder="120" min="1" required oninput="checkStep1()">
+          </div>
+          <div class="form-group">
+            <label for="windows">Antal fönster</label>
+            <input type="number" id="windows" placeholder="12" min="1" required oninput="checkStep1()">
+          </div>
+        </div>
+
+        <!-- Pris visas direkt -->
+        <div id="priceSection" class="price-section-hidden">
+          <div class="price-box">
+            <div class="price-left">
+              <div class="price-label">Ditt pris</div>
+              <div class="price-amount" id="priceAmount">0 kr</div>
+              <div class="price-detail" id="priceDetail"></div>
+            </div>
+            <div class="price-tag">40 kr / fönster</div>
+          </div>
+          <button type="button" class="submit-btn" id="continueBtn" onclick="goToStep2()">
+            Fortsätt och skicka offert →
+          </button>
+        </div>
+      </div>
+
+      <!-- STEG 2: Kontaktuppgifter -->
+      <div id="step2" style="display:none;">
+        <button type="button" class="back-btn" onclick="goToStep1()">← Ändra fönster/kvm</button>
+        <div class="step2-summary" id="step2Summary"></div>
+        <div class="form-grid" style="margin-top:1.2rem;">
+          <div class="form-group">
+            <label for="name">Namn</label>
+            <input type="text" id="name" placeholder="Anna Andersson" required>
+          </div>
+          <div class="form-group">
+            <label for="phone">Telefon</label>
+            <input type="tel" id="phone" placeholder="070-123 45 67" required>
+          </div>
+          <div class="form-group full">
+            <label for="email">E-post</label>
+            <input type="email" id="email" placeholder="anna@exempel.se" required>
+          </div>
+          <div class="form-group full">
+            <label for="address">Adress</label>
+            <input type="text" id="address" placeholder="Storgatan 1, Stockholm" required>
+          </div>
+        </div>
+        <br>
+        <button type="submit" class="submit-btn" id="sendBtn">Skicka offertförfrågan →</button>
+      </div>
+
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="kontakt-footer">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <img src="blå.png" alt="Skimra" class="footer-logo-img">
+      <p class="footer-desc">Professionell fönsterputsning för hem och företag. Kristallklara resultat — varje gång.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Tjänster</h4>
+      <ul>
+        <li><a href="#">Bostadsputsning</a></li>
+        <li><a href="#">Kommersiell</a></li>
+        <li><a href="#">Specialtjänster</a></li>
+        <li><a href="#">Fasadtvätt</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Företaget</h4>
+      <ul>
+        <li><a href="om-oss.html">Om oss</a></li>
+        <li><a href="#">Varför</a></li>
+        <li><a href="#">Hem</a></li>
+        <li><a href="kontakta.html">Kontakt</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+    </div>
+  </div>
+  <div class="footer-divider"></div>
+  <div class="footer-bottom">
+  </div>
+</footer>
+<!-- POPUP -->
+<div id="popup" class="popup-overlay">
+  <div class="popup-box">
+    <div class="popup-icon">🎉</div>
+    <h3>Offert skickad!</h3>
+    <p>Tack! Vi har tagit emot din förfrågan och återkommer inom 24 timmar.</p>
+    <button onclick="closePopup()" class="btn btn-yellow">Stäng</button>
+  </div>
+</div>
+
+<script src="quote.js"></script>
+</body>
+</html>

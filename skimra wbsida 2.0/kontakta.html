@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Skimra – Kontakta oss</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Fraunces:ital,wght@0,700;0,900;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="index.html" class="logo">
+    <img src="vit.png" alt="Skimra" class="logo-img">
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Hem</a></li>
+    <li><a href="om-oss.html">Om oss</a></li>
+    <li><a href="kontakta.html" class="nav-active">Kontakt</a></li>
+  </ul>
+  <div class="nav-right">
+    <div class="nav-phone">📞 070-123 45 67</div>
+    <a href="index.html#offert" class="btn btn-yellow">Begär offert</a>
+    <button class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html" onclick="closeMenu()">Hem</a>
+  <a href="om-oss.html" onclick="closeMenu()">Om oss</a>
+  <a href="kontakta.html" onclick="closeMenu()">Kontakt</a>
+  <a href="tel:0701234567" style="color:var(--blue);">📞 070-123 45 67</a>
+  <a href="index.html#offert" class="btn btn-yellow" onclick="closeMenu()" style="text-align:center;">Begär offert</a>
+</div>
+
+<!-- HERO -->
+<section class="contact-hero">
+  <div class="contact-hero-text">
+    <div class="hero-badge">
+      <span>✦</span>
+      <span>Vi svarar inom 24 timmar</span>
+    </div>
+    <h1>Kontakta <em>oss</em></h1>
+    <p>Har du frågor eller vill boka en tid? Fyll i formuläret så återkommer vi så snart som möjligt.</p>
+  </div>
+</section>
+
+<!-- KONTAKT INNEHÅLL -->
+<section class="contact-section">
+  <div class="contact-grid">
+
+    <!-- FORMULÄR -->
+    <div class="contact-form-wrap">
+      <h2>Skicka ett meddelande</h2>
+      <p class="contact-sub">Berätta vad du behöver hjälp med så hör vi av oss.</p>
+      <form id="contactForm">
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="cname">Namn</label>
+            <input type="text" id="cname" placeholder="Anna Andersson" required>
+          </div>
+          <div class="form-group">
+            <label for="cphone">Telefon</label>
+            <input type="tel" id="cphone" placeholder="070-123 45 67" required>
+          </div>
+          <div class="form-group full">
+            <label for="cemail">E-post</label>
+            <input type="email" id="cemail" placeholder="anna@exempel.se" required>
+          </div>
+          <div class="form-group full">
+            <label for="csubject">Ämne</label>
+            <input type="text" id="csubject" placeholder="Vad gäller det?">
+          </div>
+          <div class="form-group full">
+            <label for="cmessage">Meddelande</label>
+            <textarea id="cmessage" placeholder="Berätta mer..." rows="5" required></textarea>
+          </div>
+        </div>
+        <br>
+        <button type="submit" class="submit-btn" id="contactBtn">Skicka meddelande →</button>
+      </form>
+    </div>
+
+    <!-- INFO -->
+    <div class="contact-info">
+      <div class="info-card">
+        <div class="info-icon">📞</div>
+        <div>
+          <h3>Telefon</h3>
+          <p>070-123 45 67</p>
+          <span>Mån–Fre 08:00–17:00</span>
+        </div>
+      </div>
+      <div class="info-card">
+        <div class="info-icon">✉️</div>
+        <div>
+          <h3>E-post</h3>
+          <p>Skimra.service@gmail.com</p>
+          <span>Svar inom 24 timmar</span>
+        </div>
+      </div>
+      <div class="info-card">
+        <div class="info-icon">📍</div>
+        <div>
+          <h3>Adress</h3>
+          <p>Storgatan 1</p>
+          <span>Stockholm, Sverige</span>
+        </div>
+      </div>
+      <div class="info-card">
+        <div class="info-icon">🕐</div>
+        <div>
+          <h3>Öppettider</h3>
+          <p>Mån–Fre: 08–17</p>
+          <span>Lör: 09–14 · Sön: Stängt</span>
+        </div>
+      </div>
+
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq-section">
+  <div class="section-header">
+    <h2>Vanliga frågor</h2>
+    <p>Här hittar du svar på de vanligaste frågorna vi får.</p>
+  </div>
+  <div class="faq-grid">
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">
+        <span>Hur ofta bör jag putsa mina fönster?</span>
+        <span class="faq-arrow">▼</span>
+      </div>
+      <div class="faq-a">Vi rekommenderar fönsterputsning 2–4 gånger per år beroende på läge och miljö. Hus nära trafik eller industri kan behöva rengöring oftare.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">
+        <span>Hur lång tid tar det?</span>
+        <span class="faq-arrow">▼</span>
+      </div>
+      <div class="faq-a">För ett vanligt hus med 10–15 fönster tar det vanligtvis 30 min till 1 timmar. Större fastigheter tar självklart längre tid.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">
+        <span>Vad ingår i priset?</span>
+        <span class="faq-arrow">▼</span>
+      </div>
+      <div class="faq-a">Priset på 40 kr per fönster inkluderar av utsida, fönsterkarmar och tätningslister.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">
+        <span>Behöver jag vara hemma?</span>
+        <span class="faq-arrow">▼</span>
+      </div>
+      <div class="faq-a">Nej eftersom vi bara syslar med utsida kan du va hemma</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">
+        <span>Erbjuder ni återkommande abonnemang?</span>
+        <span class="faq-arrow">▼</span>
+      </div>
+      <div class="faq-a">Ja! Vi erbjuder abonnemang för regelbunden fönsterputsning med rabatterat pris. Kontakta oss för mer information.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">
+        <span>Vad händer om jag inte är nöjd?</span>
+        <span class="faq-arrow">▼</span>
+      </div>
+      <div class="faq-a">Vi har full nöjdhetsgaranti. Om du inte är nöjd med resultatet kommer vi tillbaka och åtgärdar det utan extra kostnad.</div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="kontakt-footer">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <img src="blå.png" alt="Skimra" class="footer-logo-img">
+      <p class="footer-desc">Professionell fönsterputsning för hem och företag. Kristallklara resultat — varje gång.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Tjänster</h4>
+      <ul>
+        <li><a href="#">Bostadsputsning</a></li>
+        <li><a href="#">Kommersiell</a></li>
+        <li><a href="#">Specialtjänster</a></li>
+        <li><a href="#">Fasadtvätt</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Företaget</h4>
+      <ul>
+        <li><a href="om-oss.html">Om oss</a></li>
+        <li><a href="#">Varför</a></li>
+        <li><a href="#">Hem</a></li>
+        <li><a href="kontakta.html">Kontakt</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+    </div>
+  </div>
+  <div class="footer-divider"></div>
+  <div class="footer-bottom">
+  </div>
+</footer>
+
+<!-- POPUP -->
+<div id="contactPopup" class="popup-overlay">
+  <div class="popup-box">
+    <div class="popup-icon">✉️</div>
+    <h3>Meddelande skickat!</h3>
+    <p>Tack för ditt meddelande! Vi återkommer inom 24 timmar.</p>
+    <button onclick="closeContactPopup()" class="btn btn-yellow">Stäng</button>
+  </div>
+</div>
+
+<script src="kontakta.js"></script>
+</body>
+</html>
